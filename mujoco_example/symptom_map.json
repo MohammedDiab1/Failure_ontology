@@ -1,0 +1,22 @@
+{
+  "_note": "This file is NOT part of the ontology. It is the only place where simulation observations are tied to ontology class names. Everything else printed by run.py is read from failure_geom.owl.",
+
+  "planning_queries": {
+    "ik": "IKQuerying",
+    "collision": "CollisionQuery"
+  },
+
+  "planning_symptom": {
+    "reach_to_grasp": "ReachabilityFailure"
+  },
+
+  "collision_diagnosis_by_obstacle": {
+    "fixed": "CollisionWithFixedObject",
+    "movable": "CollisionWithMovableObject"
+  },
+
+  "execution_symptom": {
+    "object_held_then_lost": "ObjectLost",
+    "motion_completed_goal_not_reached": "ConfigurationNotReached"
+  }
+}
