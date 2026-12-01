@@ -91,6 +91,7 @@ The repository does not include the planner, reasoner or robot software that use
 
 ## Status and limitations
 
+- The MuJoCo example was verified on 1 December 2026 from a fresh clone in a clean virtual environment (macOS arm64, Python 3.11, mujoco 4.1.0, installed from `mujoco_example/requirements.txt`): the headless run and the `--record` run both pass. With the viewer (`mjpython mujoco_example/run.py --view`) it also passes.
 - This is research code. The ontology was written for use with ROS 1 tooling; the catkin package was not built in the environment used to prepare this README.
 - The MuJoCo example was run with Python 3.11, mujoco 4.0.1 and 4.1.0, and rdflib 7.6.0 on macOS, headless, with video recording and with the viewer (`mjpython` on macOS). It was not run on other platforms.
 - The example reads the asserted axioms of `failure_geom.owl` with rdflib. It does not run an OWL reasoner and does not load the imported ontologies, so imported classes appear by name only.
